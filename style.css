@@ -1,0 +1,114 @@
+html{
+    font-family:"Momo Trust Display";
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to left,#fc1970,#ff2f97e8,#fc1970);}
+header{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 1rem 1rem;
+}
+header h1 {
+    text-align: center;
+    font-size: 90px;
+}
+section div {
+    display: flex;               
+    background-color: aliceblue;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin: 5rem;
+}
+.imagenes {
+    display: flex;
+    justify-content: flex-start;
+    width: 400px;
+    height: 500px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.texto {
+    display: flex;
+    flex-direction: column; 
+    margin: 0rem;
+    
+}
+section h1 {
+    font-size: 60px;
+    margin: 0.5rem;
+}
+section p {
+    font-size: 30px;
+    margin: 0,5rem;
+}
+table {
+    background-color: aliceblue;
+    padding: 1rem;
+    margin: 5rem;
+    border-radius: 1rem;
+    width: 1180px;
+}
+table th {
+    font-size: 40px;
+    padding: 0.5rem;
+    text-decoration: underline;
+}
+table td {
+    font-size: 25px;
+    padding: 0.5rem;
+}
+article div {
+ display:inline-block ;
+ padding: 2rem;
+}
+article div:hover{
+    transform: scale(1.2);
+}
+article{
+    border-radius: 1rem;
+    background-color:aliceblue;
+    margin: 5.5rem;
+    padding: 1rem 2rem;
+    width: max-content;
+}
+article h1{
+    font-size: 50px;
+    text-align: center;
+}
+#listaLinks {
+  display: none;
+  position: absolute;
+  top: 4rem; 
+  left: 5%;
+  transform: translateX(-50%);
+  
+}
+a {
+  display: block;
+  margin: 5px 0;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  float: left;
+}
+footer{
+    background-color:aliceblue;
+    margin: 0;
+    padding: 2rem;
+    text-align: left;
+}
+footer a{
+    font-size: 27px;
+    display: inline;
+}
+footer p{
+    display: inline;
+    font-size: 25px;
+}

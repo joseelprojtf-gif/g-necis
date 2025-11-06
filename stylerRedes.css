@@ -1,0 +1,31 @@
+html{
+    font-family:"Momo Trust Display";
+}
+h1{
+    font-size: 90px;
+    text-align: center;
+}
+header{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 1rem 1rem;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to left,#fc1970,#ff2f97e8,#fc1970);}
+    nav{
+        border-style: solid;
+        border-color: aliceblue;
+        border-radius: 1rem;
+        background-color: aliceblue;
+        margin: 2rem;
+        padding: 1rem;
+    
+        }
+        nav a{
+            font-size: 40px;
+            text-decoration:none;
+            color: black;
+        }
+    
